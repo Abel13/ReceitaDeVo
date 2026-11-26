@@ -243,9 +243,9 @@ export const RecipeFormContent = ({
                   </button>
                 </div>
                 <Input id={`name-${ing.id}`} label="Ingrediente" placeholder="Ex: Farinha de trigo" value={ing.name} onChange={e => updateIngredient(ing.id, 'name', e.target.value)} />
-                <div className="grid min-w-0 grid-cols-[minmax(0,1fr)_auto] gap-2">
+                <div className="grid min-w-0 grid-cols-1 gap-2 sm:grid-cols-[minmax(0,1fr)_minmax(0,8rem)]">
                   <NumericInput id={`qty-${ing.id}`} label="Quantidade" value={ing.quantity} onChange={val => updateIngredient(ing.id, 'quantity', val)} min={0} step={0.5} placeholder="0" />
-                  <ComboInput id={`unit-${ing.id}`} label="Unidade" placeholder="g, ml, xíc..." value={ing.unit} onChange={e => updateIngredient(ing.id, 'unit', e.target.value)} suggestions={INGREDIENT_UNITS} className="w-24" />
+                  <ComboInput id={`unit-${ing.id}`} label="Unidade" placeholder="g, ml, xíc..." value={ing.unit} onChange={e => updateIngredient(ing.id, 'unit', e.target.value)} suggestions={INGREDIENT_UNITS} />
                 </div>
                 <div>
                   <p className="text-xs font-bold uppercase tracking-widest text-cafe-muted mb-1.5">Estado</p>

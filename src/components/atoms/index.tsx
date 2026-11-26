@@ -126,7 +126,7 @@ export const NumericInput = ({
   const canIncrement = max === undefined || currentValue < max
 
   return (
-    <div className={clsx("flex flex-col gap-1", className)}>
+    <div className={clsx("flex min-w-0 flex-col gap-1", className)}>
       {label && (
         <label htmlFor={id} className="text-xs font-bold uppercase tracking-widest text-cafe-muted">
           {label}
@@ -148,7 +148,7 @@ export const NumericInput = ({
           <Minus size={18} strokeWidth={3} />
         </button>
         
-        <div className="relative flex-1">
+        <div className="relative min-w-0 flex-1">
           {leftIcon && (
             <span className="absolute left-3 top-1/2 -translate-y-1/2 text-cafe-subtle">
               {leftIcon}
