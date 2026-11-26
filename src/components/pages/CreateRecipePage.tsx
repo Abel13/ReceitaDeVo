@@ -217,9 +217,9 @@ export const RecipeFormContent = ({
                     <Trash2 size={14} />
                   </button>
                 </div>
-                <div className="grid grid-cols-2 gap-2">
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                   <Input id={`name-${ing.id}`} label="Ingrediente" placeholder="Ex: Farinha de trigo" value={ing.name} onChange={e => updateIngredient(ing.id, 'name', e.target.value)} />
-                  <div className="grid grid-cols-2 gap-1">
+                  <div className="grid min-w-0 grid-cols-2 gap-2">
                     <Input id={`qty-${ing.id}`} type="number" label="Qtd" value={ing.quantity} onChange={e => updateIngredient(ing.id, 'quantity', Number(e.target.value))} min={0} step={0.5} />
                     <Input id={`unit-${ing.id}`} label="Unid." placeholder="g" value={ing.unit} onChange={e => updateIngredient(ing.id, 'unit', e.target.value)} />
                   </div>
